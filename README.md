@@ -4,7 +4,7 @@ Crime-à-l'USTHB est un jeu vidéo d'enquête en 3D développé avec **Unity** e
 
 
 <p align="center">
-  <img src="Assets/1.png" width="400"/><br/>
+  <img src="Assets/1.png" alt="Image du projet" width="600">
 </p>
 
 ## Description
