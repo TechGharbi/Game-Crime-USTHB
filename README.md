@@ -3,11 +3,10 @@
 Crime-à-l'USTHB est un jeu vidéo d'enquête en 3D développé avec **Unity** et **Blender**. Le projet plonge le joueur dans une enquête criminelle se déroulant au sein de l'USTHB, où il devra explorer l'environnement, rechercher des indices et résoudre l'affaire grâce à ses capacités d'observation et de déduction.
 
 
-<td align="center">
+<p align="center">
   <img src="Assets/1.png" width="400"/><br/>
-</td>
+</p>
 
-    
 ## Description
 
 Le jeu a été conçu dans le but de reproduire une expérience d'investigation immersive dans un environnement universitaire. Le joueur évolue dans un monde 3D inspiré du campus de l'USTHB et interagit avec différents éléments du décor afin de recueillir des informations essentielles à la progression de l'enquête.
