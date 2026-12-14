@@ -39,10 +39,10 @@ L'ensemble des modèles 3D et des éléments visuels a été réalisé avec **Bl
 <table>
   <tr>
     <td align="center">
-      <img src="Assets/1.jpg" width="400"/><br/>
+      <img src="Assets/1.png" width="400"/><br/>
     </td>
     <td align="center">
-      <img src="Assets/2.jpg" width="400"/><br/>
+      <img src="Assets/2.png" width="400"/><br/>
     </td>
   </tr>
   <tr>
@@ -74,39 +74,39 @@ L'ensemble des modèles 3D et des éléments visuels a été réalisé avec **Bl
       <img src="Assets/9.jpg" width="400"/><br/>
     </td>
      <td align="center">
-      <img src="Assets/10.jpg" width="400"/><br/>
+      <img src="Assets/10.png" width="400"/><br/>
     </td>
   </tr>
   <tr>
      <td align="center">
-      <img src="Assets/11.jpg" width="400"/><br/>
+      <img src="Assets/11.png" width="400"/><br/>
     </td>
      <td align="center">
-      <img src="Assets/12.jpg" width="400"/><br/>
-    </td>
-  </tr>
-  <tr>
-     <td align="center">
-      <img src="Assets/13.jpg" width="400"/><br/>
-    </td>
-     <td align="center">
-      <img src="Assets/14.jpg" width="400"/><br/>
+      <img src="Assets/12.png" width="400"/><br/>
     </td>
   </tr>
   <tr>
      <td align="center">
-      <img src="Assets/15.jpg" width="400"/><br/>
+      <img src="Assets/13.png" width="400"/><br/>
     </td>
      <td align="center">
-      <img src="Assets/16.jpg" width="400"/><br/>
+      <img src="Assets/14.png" width="400"/><br/>
     </td>
   </tr>
   <tr>
      <td align="center">
-      <img src="Assets/17.jpg" width="400"/><br/>
+      <img src="Assets/15.png" width="400"/><br/>
     </td>
      <td align="center">
-      <img src="Assets/18.jpg" width="400"/><br/>
+      <img src="Assets/16.png" width="400"/><br/>
+    </td>
+  </tr>
+  <tr>
+     <td align="center">
+      <img src="Assets/17.png" width="400"/><br/>
+    </td>
+     <td align="center">
+      <img src="Assets/18.png" width="400"/><br/>
     </td>
   </tr>
 </table>
